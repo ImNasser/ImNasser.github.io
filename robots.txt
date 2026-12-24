@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nasseralnaimi.com/sitemap.xml
